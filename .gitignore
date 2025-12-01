@@ -1,0 +1,78 @@
+# Python 字节码和缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 虚拟环境
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# 模型和序列化文件
+*.pkl
+*.pickle
+*.model
+*.joblib
+*.h5
+*.pt
+*.pth
+
+# 安装包和分发文件
+dist/
+build/
+*.egg-info/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+
+# IDE 文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 日志和缓存
+*.log
+logs/
+.cache/
+
+# 临时文件
+*.tmp
+*.temp
+
+# 配置文件（敏感信息）
+config.ini
+secrets.py
+.env
+*.key
+*.pem
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# 数据文件（按需添加）
+data/raw/
+data/processed/*.pkl
+*.csv
+*.xlsx
+
+# 但保留必要的空目录结构（可选）
+!models/.gitkeep
+!data/raw/.gitkeep
+!data/processed/.gitkeep

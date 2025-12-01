@@ -1,0 +1,19 @@
+
+class MulLayer:
+    def __init__(self):
+        self.x = None
+        self.y = None
+    
+    def forward(self,x,y):
+        self.x = x
+        self.y = y
+        out = self.x * self.y
+
+        return out
+    
+    def backward(self,dout):
+        dx = dout * self.y
+        dy = dout * self.xp
+
+        return dx,dy
+    
